@@ -52,6 +52,10 @@ Never post real data in this repository, in an issue or in a screenshot.
 - The probabilities ignore the cluster effect: use them to sort, not to conclude.
 - With slashes, dates are read day first: 05/01/2027 is January 5.
 
+## Read the article
+
+[Why this kit, how it works and what it misses](https://www.linkedin.com/pulse/qualit%C3%A9-du-terrain-dune-eds-ce-que-lia-peut-faire-et-quelle-kebe-r0gqc) (LinkedIn, in French)
+
 ## Feedback
 
 Open an issue and say which application you use, which menu choice you ran, and the message displayed. Results on real surveys are especially useful, as long as they contain no individual data.

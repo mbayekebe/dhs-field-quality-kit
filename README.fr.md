@@ -52,6 +52,10 @@ Ne jamais publier de vraies données dans ce dépôt, dans une « issue » ou da
 - Les probabilités ignorent l'effet de grappe : elles servent à trier, pas à conclure.
 - Avec des barres obliques, les dates se lisent jour d'abord : 05/01/2027 est le 5 janvier.
 
+## Lire l'article
+
+[Qualité du terrain d'une EDS : ce que l'IA peut faire, et ce qu'elle ne doit pas faire](https://www.linkedin.com/pulse/qualit%C3%A9-du-terrain-dune-eds-ce-que-lia-peut-faire-et-quelle-kebe-r0gqc) (LinkedIn)
+
 ## Vos retours
 
 Ouvrir une « issue » en indiquant votre application de collecte, le choix du menu utilisé et le message affiché. Les retours sur de vraies enquêtes sont les plus utiles, à condition de ne contenir aucune donnée individuelle.
